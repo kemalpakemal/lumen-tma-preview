@@ -1,1 +1,3 @@
-SayMint Telegram Mini App static preview. This repository contains compiled public frontend assets only; the working source repository remains private.
+# Lumen
+
+Public static preview of the Lumen English-learning Telegram Mini App. The application source remains in the private `lumen-tma` repository.
